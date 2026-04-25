@@ -50,6 +50,49 @@ Brux is a specialty waffle café that needed a complete, purpose-built delivery 
 
 ---
 
+## Screenshots
+
+**Homepage**
+![Homepage](screenshots/homepage.png)
+
+**Menu**
+![Menu](screenshots/menu-page.png)
+
+**Waffle Builder**
+![Waffle Builder](screenshots/waffle-builder.png)
+
+**Cart**
+![Cart](screenshots/cart.png)
+
+**Checkout**
+![Checkout](screenshots/checkout.png)
+
+**Delivery Location**
+![Delivery Location](screenshots/checkout-delivery-map.png)
+
+**Payment Gateway**
+![Payment Gateway](screenshots/payment-gateway.png)
+
+**Order Confirmation**
+![Order Confirmation](screenshots/order-confirmation.png)
+
+**Order Tracking**
+![Order Tracking](screenshots/order-tracking.png)
+
+**Kitchen Display**
+![Kitchen Display](screenshots/kitchen-display.png)
+
+**Admin Dashboard**
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
+**Admin — Orders**
+![Admin Orders](screenshots/admin-orders.png)
+
+**Admin — Delivery Settings**
+![Admin Delivery Settings](screenshots/admin-settings.png)
+
+---
+
 ## Tech Stack
 
 ### Frontend
